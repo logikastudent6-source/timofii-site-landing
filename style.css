@@ -1,0 +1,102 @@
+body{
+  font-family: sans-serif;
+  
+  
+  
+}
+header{
+    background: linear-gradient(to right, red, green);
+   margin: 0;
+  color: white;
+  font-size: 45px;
+  padding: 5px;
+  border-radius: 8px;
+  text-align: center;
+  
+  
+}
+
+h1{
+    text-align: center;
+    margin: 50px;
+    
+    
+}
+main{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGf9RGbQKWlexJTu0C3zmIc3FafaRW5HbODzS-GlOSBQ&s=10);
+   height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+ text-shadow: 3px 4px 0px rgba(0, 0, 0, 1);
+
+
+}
+img{
+    margin: 30px;
+ 
+    display: flex;
+    justify-content: center;
+}
+p1{
+   margin: 30px;
+   font-size: 60px;
+   display: flex;
+   justify-content: center;
+   color: #fcf003;
+text-shadow: 4px 3px 0 #7A7A7A;
+background: linear-gradient(to right,#9e05b3, #36c726);
+padding: 30px;
+
+border-radius: 8px;
+}
+li{
+    font-size: 45px;
+    display: flex;
+justify-content: center;
+    background: linear-gradient(to top,red, yellow);
+    border-radius: 8px;
+    margin: 5px;
+    
+    
+}
+p2{
+  font-size: 50px;  
+  display: flex;
+     justify-content: center;
+   margin: 30px;
+   background: linear-gradient(to right,#36c726, #9e05b3);
+   padding: 20px;
+   border-radius: 8px;
+   color: #fcf003;
+text-shadow: 4px 3px 0 #7A7A7A;
+}
+li1{
+    font-size: 45px;
+    display: flex;
+justify-content: center;
+    background: linear-gradient(to top,#0621cf, #fc05ba);
+    border-radius: 8px;
+    margin: 5px;
+}
+
+footer{
+    font-size: 30px;
+    margin: 200px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+/*Зроби цей сайт красивим 😉*/
